@@ -19,8 +19,8 @@
 .top-head-in{max-width:1460px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;gap:22px}
 .logo{display:flex;gap:10px;align-items:center;text-decoration:none;flex:none}.logo-img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 2px var(--gold)}.logo-text{line-height:1}.logo-text b{font-family:"Archivo";font-size:1.45rem;color:var(--blue);letter-spacing:-.02em}.logo-text b span{color:var(--gold);-webkit-text-stroke:.6px #b89a00}.logo-text small{display:block;font-size:.66rem;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-top:2px}
 .head-search{flex:1;display:flex;max-width:680px;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;background:#f8fafd}.head-search input{flex:1;border:0;background:transparent;padding:13px 16px;font-size:.95rem;min-width:0;outline:none}.head-search button{background:var(--blue);color:#fff;border:0;padding:0 22px;font-weight:800;cursor:pointer;min-height:46px}
-.head-right{display:flex;align-items:center;gap:18px;margin-left:auto;flex:none}.icon-wrap{position:relative;text-align:center;font-size:.72rem;font-weight:700;color:var(--muted);text-decoration:none}.icon-wrap .ic{font-size:1.25rem;display:block}.icon-wrap .badge{position:absolute;top:-6px;right:-2px;background:var(--red);color:#fff;font-size:.62rem;font-weight:800;width:17px;height:17px;border-radius:50%;display:grid;place-items:center}.account{display:flex;gap:9px;align-items:center}.avatar{width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800}.account small{display:block;color:var(--muted);font-size:.72rem}.account b{font-size:.86rem;line-height:1}
-@media(max-width:760px){.head-right .account div{display:none}.top-head-in{flex-wrap:wrap;gap:10px}.head-search{order:3;flex:1 1 100%;width:100%;max-width:100%;min-width:0}.head-search input{min-width:0;flex:1 1 auto}.head-search button{flex:none;padding:0 14px;font-size:.88rem}}
+.head-right{display:flex;align-items:center;gap:18px;margin-left:auto;flex:none}.icon-wrap{position:relative;text-align:center;font-size:.72rem;font-weight:700;color:var(--muted);text-decoration:none}.icon-wrap .ic{font-size:1.25rem;display:block}.icon-wrap .badge{position:absolute;top:-6px;right:-2px;background:var(--red);color:#fff;font-size:.62rem;font-weight:800;width:17px;height:17px;border-radius:50%;display:grid;place-items:center}
+@media(max-width:760px){.top-head-in{flex-wrap:wrap;gap:10px}.head-search{order:3;flex:1 1 100%;width:100%;max-width:100%;min-width:0}.head-search input{min-width:0;flex:1 1 auto}.head-search button{flex:none;padding:0 14px;font-size:.88rem}}
 /* LAYOUT 3 columns */
 .layout{max-width:1460px;margin:0 auto;padding:18px;display:grid;grid-template-columns:232px minmax(0,1fr) 318px;gap:18px;align-items:start}
 @media(max-width:1180px){.layout{grid-template-columns:210px minmax(0,1fr)}.rightbar{grid-column:1/-1;position:static!important}}
@@ -141,7 +141,6 @@ footer{background:#fff;border-top:1px solid var(--line);margin-top:36px}.footer-
   <div class="head-right">
     <a class="icon-wrap" href="#deals"><span class="ic">🔔</span><span class="badge">2</span>Alerts</a>
     <a class="icon-wrap" href="#repair"><span class="ic">🔧</span>Repair</a>
-    <div class="account"><span class="avatar">R</span><div><small>Hello, KaPartner</small><b>My Account</b></div></div>
   </div>
 </div></header>
 
